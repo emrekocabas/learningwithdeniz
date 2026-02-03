@@ -129,14 +129,14 @@ document.addEventListener('DOMContentLoaded', function () {
             'service-11plus-f2': '✓ Non-Verbal Reasoning',
             'service-11plus-f3': '✓ English & Maths',
             'service-ilr-title': 'ILR Language Exams',
-            'service-ilr-desc': 'Specialised preparation for Interagency Language Roundtable proficiency tests in English and Turkish.',
+            'service-ilr-desc': 'Specialised preparation for Interagency Language Roundtable (ILR) proficiency tests in English.',
             'service-ilr-f1': '✓ Government standards',
             'service-ilr-f2': '✓ All skill areas',
-            'service-ilr-f3': '✓ Professional certification',
+            'service-ilr-f3': '✓ Speaking & Listening tests',
             // About
             'about-title': 'About Me',
             'about-lead': "I'm Deniz — a passionate language educator who believes every student has the potential to excel.",
-            'about-p1': "My journey began in the classrooms of Turkey, where I spent over a decade teaching English to students of all ages. From energetic primary schoolers learning their first English words to ambitious high schoolers preparing for university entrance exams, I've had the privilege of guiding hundreds of students toward their goals.",
+            'about-p1': "My journey began in the classrooms of Turkey, where I spent over a decade teaching English to students of all ages. From energetic primary schoolers learning their first English words to ambitious secondary school students preparing for university entrance exams, I've had the privilege of guiding hundreds of students toward their academic goals.",
             'about-p2': "In 2025, I earned my CELTA certification from Cambridge Assessment and relocated to London to continue my teaching mission. Today, I specialise in private tutoring, offering personalised lessons that adapt to each student's unique learning style and objectives.",
             'about-p3': "I'm based in Richmond, London and offer one-to-one lessons, group sessions, or online classes — whatever works best for you.",
             'about-cta': "Let's Work Together",
@@ -145,7 +145,7 @@ document.addEventListener('DOMContentLoaded', function () {
             'booking-title': 'Book a Lesson',
             'booking-subtitle': 'Choose your lesson type and schedule a convenient time',
             'booking-btn': 'Book Now',
-            'booking-duration': '1 hour',
+            'booking-duration': '50 minutes',
             'booking-english-title': 'English Lessons',
             'booking-english-desc': 'General English, Business English, and conversation practice.',
             'booking-turkish-title': 'Turkish Lessons',
@@ -153,9 +153,9 @@ document.addEventListener('DOMContentLoaded', function () {
             'booking-11plus-title': '11+ Exam Preparation',
             'booking-11plus-desc': 'Comprehensive preparation for UK selective school entrance exams.',
             'booking-ilr-title': 'ILR Language Exams',
-            'booking-ilr-desc': 'Preparation for Interagency Language Roundtable proficiency tests.',
+            'booking-ilr-desc': 'Preparation for Interagency Language Roundtable (ILR) proficiency tests.',
             'booking-info-format': 'In-person, Online & Group Lessons',
-            'booking-info-days': 'Monday - Friday',
+            'booking-info-days': 'Monday - Sunday',
             'booking-info-hours': '09:00 - 18:00 (UK Time)',
             'booking-info-confirm': 'Confirmation within 24 hours',
             // Contact
@@ -257,10 +257,10 @@ document.addEventListener('DOMContentLoaded', function () {
             'service-11plus-f3': '✓ İngilizce & Matematik',
             // ILR Exams
             'service-ilr-title': 'ILR Dil Sınavları',
-            'service-ilr-desc': 'İngilizce ve Türkçe için Interagency Language Roundtable yeterlilik testlerine özel hazırlık.',
+            'service-ilr-desc': 'Interagency Language Roundtable (ILR) İngilizce yeterlilik testlerine özel hazırlık.',
             'service-ilr-f1': '✓ Devlet standartları',
             'service-ilr-f2': '✓ Tüm beceri alanları',
-            'service-ilr-f3': '✓ Profesyonel sertifikasyon',
+            'service-ilr-f3': '✓ Konuşma & Dinleme testleri',
             // About
             'about-title': 'Hakkımda',
             'about-lead': "Ben Deniz — her öğrencinin başarılı olma potansiyeline sahip olduğuna inanan tutkulu bir dil eğitimcisiyim.",
@@ -273,7 +273,7 @@ document.addEventListener('DOMContentLoaded', function () {
             'booking-title': 'Ders Rezervasyonu',
             'booking-subtitle': 'Ders türünü seçin ve uygun bir zaman planlayın',
             'booking-btn': 'Randevu Al',
-            'booking-duration': '1 saat',
+            'booking-duration': '50 dakika',
             'booking-english-title': 'İngilizce Dersleri',
             'booking-english-desc': 'Genel İngilizce, İş İngilizcesi ve konuşma pratiği.',
             'booking-turkish-title': 'Türkçe Dersleri',
@@ -281,9 +281,9 @@ document.addEventListener('DOMContentLoaded', function () {
             'booking-11plus-title': '11+ Sınav Hazırlığı',
             'booking-11plus-desc': 'İngiltere seçici okul giriş sınavları için kapsamlı hazırlık.',
             'booking-ilr-title': 'ILR Dil Sınavları',
-            'booking-ilr-desc': 'Interagency Language Roundtable yeterlilik testlerine hazırlık.',
+            'booking-ilr-desc': 'Interagency Language Roundtable (ILR) yeterlilik testlerine hazırlık.',
             'booking-info-format': 'Yüz yüze, Online & Grup Dersler',
-            'booking-info-days': 'Pazartesi - Cuma',
+            'booking-info-days': 'Pazartesi - Pazar',
             'booking-info-hours': '09:00 - 18:00 (UK Saati)',
             'booking-info-confirm': '24 saat içinde onay',
             // Contact
@@ -504,15 +504,9 @@ document.addEventListener('DOMContentLoaded', function () {
             const dd = String(today.getDate()).padStart(2, '0');
             bookingDateInput.min = `${yyyy}-${mm}-${dd}`;
 
-            // Validate that selected date is Mon-Fri
+            // All days are now available (Monday - Sunday)
             bookingDateInput.addEventListener('change', function () {
-                const selectedDate = new Date(this.value);
-                const dayOfWeek = selectedDate.getDay();
-
-                if (dayOfWeek === 0 || dayOfWeek === 6) {
-                    alert('Please select a weekday (Monday - Friday). Weekend lessons are not available.');
-                    this.value = '';
-                }
+                // No day restriction - all days are valid
             });
         }
 
