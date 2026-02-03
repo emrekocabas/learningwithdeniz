@@ -96,7 +96,7 @@ document.addEventListener('DOMContentLoaded', function () {
             'journey-stat-students': 'students annually',
             'journey-3-title': 'High School English Teacher',
             'journey-3-location': 'Ministry of Education, Turkey',
-            'journey-3-desc': 'Prepared students for university entrance exams. Achieved "Expert Teacher" status with 99/100 score.',
+            'journey-3-desc': 'Prepared students for university entrance exams. Achieved "Expert Teacher" status with a score of 99/100.',
             'journey-3-stat1': "6 years'",
             'journey-3-stat2': 'Expert Teacher',
             'journey-stat-cert': 'certification',
